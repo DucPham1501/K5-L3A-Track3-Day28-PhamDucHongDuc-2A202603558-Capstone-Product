@@ -13,8 +13,8 @@ Phạm Đức Hồng Đức trình bày trong 4 phút. Số liệu lấy từ ma
 ## Lệnh chạy live
 
 ```powershell
-python -m submission.demo_replay C-005 --seed 11
-python -m submission.demo_replay C-006 --seed 11
+python -X utf8 -m submission.demo_replay C-005 --seed 11
+python -X utf8 -m submission.demo_replay C-006 --seed 11
 python run.py all
 ```
 
@@ -29,6 +29,6 @@ python run.py all
 
 ## Video dự phòng
 
-[Demo dự phòng MP4](demo-backup.mp4) trình bày năm nhịp và chiếu kết quả chạy lại hai ca C-005/C-006 từ slice. Có thể phát trực tiếp từ tệp khi trình chiếu.
+[Demo dự phòng MP4](demo-backup.mp4) dài 1 phút 35 giây, trình bày đủ năm nhịp và có phụ đề giải thích bằng tiếng Việt. Video dựng lại phần terminal từ lệnh và output thực tế của hai ca trong slice. Ca `C-005` bắt đầu ở 00:07 và ca `C-006` bắt đầu ở 00:36. Cả hai lệnh kết thúc với mã 0.
 
-Sau khi tag được đẩy, video cũng có tại [bản MP4 trên GitHub ở tag nop-d28](https://github.com/DucPham1501/K5-L3A-Track3-Day28-PhamDucHongDuc-2A202603558-Capstone-Product/raw/refs/tags/nop-d28/submission/demo-backup.mp4).
+[Tải video MP4 từ tag nop-d28 trên GitHub](https://github.com/DucPham1501/K5-L3A-Track3-Day28-PhamDucHongDuc-2A202603558-Capstone-Product/raw/refs/tags/nop-d28/submission/demo-backup.mp4).
